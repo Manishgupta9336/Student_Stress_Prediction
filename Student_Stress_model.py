@@ -163,7 +163,7 @@ st.markdown("""
 # ---------------------------------------------------------------
 # Load model artifacts
 # ---------------------------------------------------------------
-model = joblib.load('student_stress_model.pkl')
+model = joblib.load('Student_stress_model.pkl')
 scaler = joblib.load('scaler.pkl')
 
 # ---------------------------------------------------------------
